@@ -1,7 +1,7 @@
 [![Portfolio — serenwoon.github.io/portfolio](https://img.shields.io/badge/Portfolio-serenwoon.github.io%2Fportfolio-2E2E2E?style=for-the-badge&labelColor=161616)](https://serenwoon.github.io/portfolio/)
 
 
-화면과 그림을 붙인 열아홉 장짜리 포트폴리오는 [**serenwoon.github.io/portfolio**](https://serenwoon.github.io/portfolio/)에 있습니다. 바로 열어 볼 수 있는 것은 [quote-review](https://serenwoon.github.io/quote-review/), [g2b-daily](https://serenwoon.github.io/g2b-daily/), [star-voyage](https://star-voyage-sooty.vercel.app), [star-cards](https://star-cards-tau.vercel.app), [다시, 한 걸음](https://one-step-beta.vercel.app), [야구 커리어 게임](https://baseball-career-sim.vercel.app) 여섯입니다.
+화면과 그림을 붙인 스물여섯 장짜리 포트폴리오는 [**serenwoon.github.io/portfolio**](https://serenwoon.github.io/portfolio/)에 있습니다. 바로 열어 볼 수 있는 것은 [quote-review](https://serenwoon.github.io/quote-review/), [g2b-daily](https://serenwoon.github.io/g2b-daily/), [star-voyage](https://star-voyage-sooty.vercel.app), [star-cards](https://star-cards-tau.vercel.app), [다시, 한 걸음](https://one-step-beta.vercel.app), [야구 커리어 게임](https://baseball-career-sim.vercel.app) 여섯입니다.
 
 ## Featured <sub>대표작</sub>
 
@@ -141,6 +141,23 @@ MABC 결선작 「다시, 한 걸음」과 그 고도화 판입니다. 청년정
 
 [DACON 나라장터 법령 위반 모니터링 AI 경진대회](https://serenwoon.github.io/portfolio/#h-experience) <sub>2026.08 – 09</sub><br>
 파인튜닝이 금지된 고정 LLM으로 공고 한 건의 검토 항목 24개를 판정하는 파이프라인을 만들었습니다.
+
+[LOTTE AX Challenge 2026 · 롯데호텔 과제](https://serenwoon.github.io/portfolio/#h-lotte) <sub>2026.10.28 – 11.04</sub><br>
+개인으로 참가해 OTA 예약 뒤에 숨은 단골을 찾는 고객 데이터 통합·추천 에이전트 「숨은 단골」을 예선에 냈습니다. 첫 단계인 동일 고객 식별을 정답을 아는 합성 고객 자료로 먼저 쟀습니다. 상식 기준선은 같은 사람 쌍의 60%를 합쳤지만 다른 사람을 약 1,500쌍 잘못 합쳤고, 결과를 본 뒤 조건 하나를 더한 탐색판은 55%, 8쌍이었습니다. 미리 정한 기준으로는 세 번 모두 부분 통과입니다. 측정은 [hotel-identity-synthetic](https://github.com/serenwoon/hotel-identity-synthetic)에 있습니다.
+
+[국부펀드 KIC, AI 에이전트 공모전](https://serenwoon.github.io/portfolio/#h-experience) <sub>2026.11.11 – 11.12</sub><br>
+개인으로 참가해 「퀀트 검증실」 예선 기획서를 냈습니다. 투자 가설 한 문장을 받아 백테스트와 일곱 가지 함정 검사를 거쳐 신호등 판정이 붙은 리포트로 답하는 Agent입니다. 기획서의 리포트 예시는 가상 데이터입니다.
+
+[현대자동차그룹 차량용 앱 개발 공모전](https://serenwoon.github.io/portfolio/#h-drivewell) <sub>2026.10.27 – 11.15</sub><br>
+5인 팀 「Drive Well」에서 판정 엔진을 맡았습니다. 내비의 다음 회전과 차의 깜빡이·감속을 맞춰 운전을 상황까지 보고 평가하는 Pleos Connect 차량용 앱입니다. 팀의 기준 구현과 시나리오 11개의 결과가 글자까지 같은지 골든 테스트로 맞췄고, 엔진만 떼어 잰 부하는 시내 2시간 주행에서 0.1초 한 칸당 136ns였습니다(맥 JVM, 차량 기기 값 아님).
+
+[제주 AI·빅데이터 활용 AI Agent 개발 챌린지](https://serenwoon.github.io/portfolio/#h-maeul) <sub>2026.11.14 – 11.19</sub><br>
+개인으로 참가해 「우리 마을 진단서」를 냈습니다. 읍·면·동을 고르면 다섯 꼭지를 비슷한 마을과 견준 진단서 한 장을 만듭니다. 숫자는 코드가 내고 AI는 질문 이해와 요약만 맡으며, 요약 속 숫자가 도구의 숫자에 없으면 돌려보냅니다. 215개 질문을 실제로 돌려 215개 모두 맞는 마을의 진단서가 나왔습니다.
+
+[통합데이터플랫폼(원-윈도우) 활용 아이디어 공모전](https://serenwoon.github.io/portfolio/#h-sumu) <sub>2026.11.24</sub><br>
+개인으로 참가해 「데이터 스무고개」 기획서를 하루 만에 냈습니다. 검색 결과가 너무 많을 때 포털이 다섯 번 안으로 되물어 좁혀 주는 기능입니다. 검색어 넷의 앞쪽 200건에 규칙을 미리 적용해 보니 「유동인구」 190건이 두 번의 질문으로 15건이 됐고, 그 가운데 조건에 맞다고 확인된 것은 1건이었습니다.
+
+<sub>롯데 AX 말고 셋은 아직 결과가 나오지 않아 제출까지만 적었습니다. Drive Well의 화면과 앱은 팀 몫이고 저는 판정 엔진을 맡았습니다. 우리 마을 진단서 저장소는 대회 데이터 조건 때문에 비공개입니다.</sub>
 
 ### Solar for Bid
 

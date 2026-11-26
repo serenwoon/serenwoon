@@ -1,7 +1,7 @@
 [![Portfolio — serenwoon.github.io/portfolio](https://img.shields.io/badge/Portfolio-serenwoon.github.io%2Fportfolio-2E2E2E?style=for-the-badge&labelColor=161616)](https://serenwoon.github.io/portfolio/)
 
 
-화면과 그림을 붙인 스물여섯 장짜리 포트폴리오는 [**serenwoon.github.io/portfolio**](https://serenwoon.github.io/portfolio/)에 있습니다. 바로 열어 볼 수 있는 것은 [quote-review](https://serenwoon.github.io/quote-review/), [g2b-daily](https://serenwoon.github.io/g2b-daily/), [star-voyage](https://star-voyage-sooty.vercel.app), [star-cards](https://star-cards-tau.vercel.app), [다시, 한 걸음](https://one-step-beta.vercel.app), [야구 커리어 게임](https://baseball-career-sim.vercel.app) 여섯입니다.
+화면과 그림을 붙인 스물여섯 장짜리 포트폴리오는 [**serenwoon.github.io/portfolio**](https://serenwoon.github.io/portfolio/)에 있습니다. 같은 내용을 바탕화면의 창으로 열어 보는 [창으로 보기](https://serenwoon.github.io/portfolio/windows/) 판도 있습니다. 바로 열어 볼 수 있는 것은 [quote-review](https://serenwoon.github.io/quote-review/), [g2b-daily](https://serenwoon.github.io/g2b-daily/), [star-voyage](https://star-voyage-sooty.vercel.app), [star-cards](https://star-cards-tau.vercel.app), [다시, 한 걸음](https://one-step-beta.vercel.app), [야구 커리어 게임](https://baseball-career-sim.vercel.app) 여섯입니다.
 
 ## Featured <sub>대표작</sub>
 
@@ -196,6 +196,7 @@ LINC 3.0 기업연계 캡스톤 <sub>2023</sub><br>
 
 <a href="mailto:wjddns5161@gmail.com"><img src="https://img.shields.io/badge/wjddns5161@gmail.com-2E2E2E?style=flat-square&logo=gmail&logoColor=F4F4F4" alt="이메일 wjddns5161@gmail.com"></a>
 <a href="https://serenwoon.github.io/portfolio/"><img src="https://img.shields.io/badge/serenwoon.github.io%2Fportfolio-2E2E2E?style=flat-square" alt="포트폴리오 serenwoon.github.io/portfolio"></a>
+<a href="https://serenwoon.github.io/portfolio/windows/"><img src="https://img.shields.io/badge/%EC%B0%BD%EC%9C%BC%EB%A1%9C_%EB%B3%B4%EA%B8%B0-2E2E2E?style=flat-square" alt="창으로 보기 serenwoon.github.io/portfolio/windows"></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=wave&color=2E2E2E&height=120&section=footer">

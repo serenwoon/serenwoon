@@ -1,7 +1,15 @@
 [![Portfolio — serenwoon.github.io/portfolio](https://img.shields.io/badge/Portfolio-serenwoon.github.io%2Fportfolio-2E2E2E?style=for-the-badge&labelColor=161616)](https://serenwoon.github.io/portfolio/)
+[![PDF — 26쪽](https://img.shields.io/badge/PDF-26%EC%AA%BD-2E2E2E?style=for-the-badge&labelColor=161616)](https://serenwoon.github.io/portfolio/portfolio.pdf)
 
 
-화면과 그림을 붙인 스물여섯 장짜리 포트폴리오는 [**serenwoon.github.io/portfolio**](https://serenwoon.github.io/portfolio/)에 있습니다. 같은 내용을 바탕화면의 창으로 열어 보는 [창으로 보기](https://serenwoon.github.io/portfolio/windows/) 판도 있습니다. 바로 열어 볼 수 있는 것은 [quote-review](https://serenwoon.github.io/quote-review/), [g2b-daily](https://serenwoon.github.io/g2b-daily/), [star-voyage](https://star-voyage-sooty.vercel.app), [star-cards](https://star-cards-tau.vercel.app), [다시, 한 걸음](https://one-step-beta.vercel.app), [야구 커리어 게임](https://baseball-career-sim.vercel.app) 여섯입니다.
+화면과 그림을 붙인 스물여섯 장짜리 포트폴리오를 두 가지로 볼 수 있습니다.
+
+| 반응형 웹 | PDF |
+| :-- | :-- |
+| [**한 페이지로 보기**](https://serenwoon.github.io/portfolio/) · [**창으로 보기**](https://serenwoon.github.io/portfolio/windows/) | [**portfolio.pdf**](https://serenwoon.github.io/portfolio/portfolio.pdf) <sub>26쪽 · 7MB</sub> |
+| 스물여섯 장을 한 페이지에 이었고, 화면 폭에 따라 12칸·8칸·4칸으로 바뀝니다. 창 판은 같은 장을 바탕화면의 창으로 엽니다. | 같은 스물여섯 장을 한 장에 한 쪽씩 담았습니다. 글자를 고를 수 있고 링크가 살아 있습니다. 긴 장은 쪽도 길어서 쪽 높이가 장마다 다릅니다. |
+
+바로 열어 볼 수 있는 것은 [quote-review](https://serenwoon.github.io/quote-review/), [g2b-daily](https://serenwoon.github.io/g2b-daily/), [star-voyage](https://star-voyage-sooty.vercel.app), [star-cards](https://star-cards-tau.vercel.app), [다시, 한 걸음](https://one-step-beta.vercel.app), [야구 커리어 게임](https://baseball-career-sim.vercel.app) 여섯입니다.
 
 ## Featured <sub>대표작</sub>
 
@@ -197,6 +205,7 @@ LINC 3.0 기업연계 캡스톤 <sub>2023</sub><br>
 <a href="mailto:wjddns5161@gmail.com"><img src="https://img.shields.io/badge/wjddns5161@gmail.com-2E2E2E?style=flat-square&logo=gmail&logoColor=F4F4F4" alt="이메일 wjddns5161@gmail.com"></a>
 <a href="https://serenwoon.github.io/portfolio/"><img src="https://img.shields.io/badge/serenwoon.github.io%2Fportfolio-2E2E2E?style=flat-square" alt="포트폴리오 serenwoon.github.io/portfolio"></a>
 <a href="https://serenwoon.github.io/portfolio/windows/"><img src="https://img.shields.io/badge/%EC%B0%BD%EC%9C%BC%EB%A1%9C_%EB%B3%B4%EA%B8%B0-2E2E2E?style=flat-square" alt="창으로 보기 serenwoon.github.io/portfolio/windows"></a>
+<a href="https://serenwoon.github.io/portfolio/portfolio.pdf"><img src="https://img.shields.io/badge/PDF_%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0-2E2E2E?style=flat-square" alt="포트폴리오 PDF 내려받기"></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=wave&color=2E2E2E&height=120&section=footer">

@@ -1,15 +1,25 @@
 [![Portfolio — serenwoon.github.io/portfolio](https://img.shields.io/badge/Portfolio-serenwoon.github.io%2Fportfolio-2E2E2E?style=for-the-badge&labelColor=161616)](https://serenwoon.github.io/portfolio/)
-[![PDF — 26쪽](https://img.shields.io/badge/PDF-26%EC%AA%BD-2E2E2E?style=for-the-badge&labelColor=161616)](https://serenwoon.github.io/portfolio/portfolio.pdf)
+[![PDF — 31쪽](https://img.shields.io/badge/PDF-31%EC%AA%BD-2E2E2E?style=for-the-badge&labelColor=161616)](https://serenwoon.github.io/portfolio/portfolio.pdf)
 
 
-화면과 그림을 붙인 스물여섯 장짜리 포트폴리오를 두 가지로 볼 수 있습니다.
+화면과 그림을 붙인 서른한 장짜리 포트폴리오를 두 가지로 볼 수 있습니다.
 
 | 반응형 웹 | PDF |
 | :-- | :-- |
-| [**한 페이지로 보기**](https://serenwoon.github.io/portfolio/) · [**창으로 보기**](https://serenwoon.github.io/portfolio/windows/) | [**portfolio.pdf**](https://serenwoon.github.io/portfolio/portfolio.pdf) <sub>26쪽 · 7MB</sub> |
-| 스물여섯 장을 한 페이지에 이었고, 화면 폭에 따라 12칸·8칸·4칸으로 바뀝니다. 창 판은 같은 장을 바탕화면의 창으로 엽니다. | 한 장을 한 쪽에 담았습니다. 글자를 고를 수 있고 링크도 살아 있습니다. 긴 장은 쪽도 길어서 쪽 높이가 장마다 다릅니다. |
+| [**한 페이지로 보기**](https://serenwoon.github.io/portfolio/) · [**창으로 보기**](https://serenwoon.github.io/portfolio/windows/) | [**portfolio.pdf**](https://serenwoon.github.io/portfolio/portfolio.pdf) <sub>31쪽 · 7.5MB</sub> |
+| 서른한 장을 한 페이지에 이었고, 화면 폭에 따라 12칸·8칸·4칸으로 바뀝니다. 창 판은 같은 장을 바탕화면의 창으로 엽니다. | 한 장을 한 쪽에 담았습니다. 글자를 고를 수 있고 링크도 살아 있습니다. 긴 장은 쪽도 길어서 쪽 높이가 장마다 다릅니다. |
 
 바로 열어 볼 수 있는 것은 일곱입니다 — [quote-review](https://serenwoon.github.io/quote-review/) · [g2b-daily](https://serenwoon.github.io/g2b-daily/) · [붐비는 날 달력](https://serenwoon.github.io/olpark-calendar/) · [star-voyage](https://star-voyage-sooty.vercel.app) · [star-cards](https://star-cards-tau.vercel.app) · [다시, 한 걸음](https://one-step-beta.vercel.app) · [야구 커리어 게임](https://baseball-career-sim.vercel.app)
+
+## Work <sub>회사 일</sub>
+
+금융권 차세대 사업의 PMO에서 AI 부문을 맡고 있습니다(2026.11 ~, 18개월). 수행사가 AI로 만드는 코드와 업무 매뉴얼·챗봇을 발주처 편에서 검토하고, 승인 판정에 쓸 기준을 세웁니다. 합격 기준이 없으면 인수 때 가부를 가릴 근거가 없어서, 착수 단계에 AI 검토 양식 11종과 운영 승인 점검표 24항목(필수 20 · 권장 4, 초안)부터 만들었습니다. 구현 단계의 코드 리뷰와 테스트 단계의 답변 품질 평가는 그다음 일입니다.
+
+투입 뒤 폐쇄망에서는 AI를 쓸 수 없어서, 투입 전에 PMO 양식 47종을 AI로 고객사 양식판으로 만들고 반입 목록까지 준비했습니다. 수행사의 산출물 테일러링 내역서 98행은 발주 문서 · 수행계획서와 대조해 검토의견 21건을 썼습니다.
+
+사내 과제로 만든 프로젝트 관리 시스템(아래 PMS)은 200명 근무 부하에서 화면 응답(p95)을 6.9초에서 0.13초로 줄였습니다(서버와 부하 발생기가 같은 노트북에 있던 값). 다음 판에서는 AI 에이전트 여섯에게 역할별로 써 보게 해 문제 74건을 받았고, 여섯 중 다섯이 짚은 「화면의 숫자를 믿을 수 없다」부터 고쳤습니다.
+
+<sub>사업과 발주처, 회사 이름은 밝히지 않습니다. 같은 내용을 포트폴리오의 [AI Review](https://serenwoon.github.io/portfolio/#h-review) · [Closed Network](https://serenwoon.github.io/portfolio/#h-closed) · [PMS](https://serenwoon.github.io/portfolio/#h-pms) 장에 그림과 함께 실었습니다.</sub>
 
 ## Featured <sub>대표작</sub>
 
@@ -23,7 +33,7 @@
 
 판을 낼 때마다 자동 검사를 다시 돌렸고, 몇 판은 고친 범위만 돌렸습니다. 전체 검사는 v0.7의 57건에서 v0.47의 1,919건이 됐습니다. 그 사이 두 번은 Claude에게 평가를 따로 맡겼고, 나온 결함은 일부를 빼고 뒤 판에서 고쳤습니다.
 
-<sub>그림은 v0.40의 대시보드이고 가상 예시 프로젝트의 자료입니다. 2026.10.13에 캡처해 흑백으로 바꿔 실었습니다. 저장소는 비공개이고, 다른 화면과 검사 기록, 평가는 포트폴리오의 PMS 세 장에 있습니다.</sub>
+<sub>그림은 v0.40의 대시보드이고 가상 예시 프로젝트의 자료입니다. 2026.10.13에 캡처해 흑백으로 바꿔 실었습니다. 저장소는 비공개이고, 다른 화면과 검사 기록, 평가, 부하 시험은 포트폴리오의 PMS 네 장에 있습니다.</sub>
 
 ### quote-review <sub>인용 검토 화면</sub>
 

@@ -6,7 +6,7 @@
 
 | 반응형 웹 | PDF |
 | :-- | :-- |
-| [**한 페이지로 보기**](https://serenwoon.github.io/portfolio/) · [**창으로 보기**](https://serenwoon.github.io/portfolio/windows/) | [**portfolio.pdf**](https://serenwoon.github.io/portfolio/portfolio.pdf) <sub>32쪽 · 7.6MB</sub> |
+| [**한 페이지로 보기**](https://serenwoon.github.io/portfolio/) · [**창으로 보기**](https://serenwoon.github.io/portfolio/windows/) | [**portfolio.pdf**](https://serenwoon.github.io/portfolio/portfolio.pdf) <sub>32쪽 · 7.9MB</sub> |
 | 서른두 장을 한 페이지에 이었고, 화면 폭에 따라 12칸·8칸·4칸으로 바뀝니다. 창 판은 같은 장을 바탕화면의 창으로 엽니다. | 한 장을 한 쪽에 담았습니다. 글자를 고를 수 있고 링크도 살아 있습니다. 긴 장은 쪽도 길어서 쪽 높이가 장마다 다릅니다. |
 
 바로 열어 볼 수 있는 것은 일곱입니다 — [quote-review](https://serenwoon.github.io/quote-review/) · [g2b-daily](https://serenwoon.github.io/g2b-daily/) · [붐비는 날 달력](https://serenwoon.github.io/olpark-calendar/) · [star-voyage](https://star-voyage-sooty.vercel.app) · [star-cards](https://star-cards-tau.vercel.app) · [다시, 한 걸음](https://one-step-beta.vercel.app) · [야구 커리어 게임](https://baseball-career-sim.vercel.app)

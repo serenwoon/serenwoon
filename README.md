@@ -203,7 +203,7 @@ OTA 예약 뒤에 숨은 단골을 찾는 고객 데이터 통합·추천 에이
 ## Education <sub>학력</sub>
 
 한양대학교 ERICA <sub>2020.03 – 2026.08</sub><br>
-산업인공지능학과와 ICT융합학부를 복수전공하고 2026년 8월에 졸업했습니다.
+산업인공지능전공과 ICT융합학부 미디어테크놀로지전공을 복수전공하고 2026년 8월에 졸업했습니다.
 
 LINC 3.0 기업연계 캡스톤 <sub>2023</sub><br>
 4인 팀 「Slack을 이용한 데이터 리포팅」에서 파이프라인의 양 끝단인 댓글 수집과 Superset 대시보드를 맡았습니다. 그때는 감정분석이 맞는지 따져 보지 않았고, 2026년에 [youtube-sentiment-pipeline](https://github.com/serenwoon/youtube-sentiment-pipeline)으로 다시 만들어 쟀습니다.

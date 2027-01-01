@@ -7,26 +7,31 @@
 [![PDF — 14쪽](https://img.shields.io/badge/PDF-14%EC%AA%BD-2E2E2E?style=for-the-badge&labelColor=161616)](https://serenwoon.github.io/portfolio/portfolio.pdf)
 
 
-화면과 그림을 붙인 열네 장짜리 포트폴리오를 웹과 PDF로 볼 수 있습니다.
+포트폴리오는 [웹](https://serenwoon.github.io/portfolio/)과 [PDF](https://serenwoon.github.io/portfolio/portfolio.pdf) <sub>14쪽 · 3.4MB</sub>로 볼 수 있습니다. 골라 묶은 요약판도 있습니다. [금융 IT기획](https://serenwoon.github.io/portfolio/portfolio-finance.pdf) <sub>9쪽</sub> · [AI 서비스 기획](https://serenwoon.github.io/portfolio/portfolio-ai.pdf) <sub>9쪽</sub>
 
-| 반응형 웹 | PDF |
+**바로 열어 볼 수 있는 것**
+
+| | |
 | :-- | :-- |
-| [**한 페이지로 보기**](https://serenwoon.github.io/portfolio/) · [**창으로 보기**](https://serenwoon.github.io/portfolio/windows/) | [**portfolio.pdf**](https://serenwoon.github.io/portfolio/portfolio.pdf) <sub>14쪽 · 4.0MB</sub> |
-| 화면 폭에 따라 12칸·8칸·4칸으로 바뀝니다. 창 판은 같은 장을 바탕화면의 창으로 엽니다. | 한 장에 한 쪽씩 담았습니다. 골라 묶은 요약판도 있습니다. [금융 IT기획](https://serenwoon.github.io/portfolio/portfolio-finance.pdf) <sub>9쪽</sub> · [AI 서비스 기획](https://serenwoon.github.io/portfolio/portfolio-ai.pdf) <sub>9쪽</sub> |
-
-설치 없이 바로 열어 볼 수 있는 것은 열한 가지입니다. 최근에 만든 순서입니다.
-
-[출근 게임](https://serenwoon.github.io/commute-train/) · [영수증의 둘째 칸](https://serenwoon.github.io/receipt-second-column/) · [붐비는 날 달력](https://serenwoon.github.io/olpark-calendar/) · [AI 조간](https://serenwoon.github.io/ai-jogan/) · [야구 커리어 게임](https://baseball-career-sim.vercel.app) · [star-cards](https://star-cards-tau.vercel.app) · [star-voyage](https://star-voyage-sooty.vercel.app) · [믿어도 돼?](https://public-ai-audit.vercel.app) · [다시, 한 걸음](https://one-step-beta.vercel.app) · [quote-review](https://serenwoon.github.io/quote-review/) · [g2b-daily](https://serenwoon.github.io/g2b-daily/)
+| 생활 | [붐비는 날 달력](https://serenwoon.github.io/olpark-calendar/) · [영수증의 둘째 칸](https://serenwoon.github.io/receipt-second-column/) · [다시, 한 걸음](https://one-step-beta.vercel.app) · [믿어도 돼?](https://public-ai-audit.vercel.app) |
+| 데이터와 소식 | [AI 조간](https://serenwoon.github.io/ai-jogan/) · [g2b-daily](https://serenwoon.github.io/g2b-daily/) · [quote-review](https://serenwoon.github.io/quote-review/) |
+| 게임과 놀이 | [출근 게임](https://serenwoon.github.io/commute-train/) · [야구 커리어 게임](https://baseball-career-sim.vercel.app) · [star-cards](https://star-cards-tau.vercel.app) · [star-voyage](https://star-voyage-sooty.vercel.app) |
 
 ## Work <sub>회사 일</sub>
 
-금융권 차세대 사업의 PMO에서 AI 부문을 맡고 있습니다(2026.10 ~, 18개월). 수행사가 AI로 만드는 코드와 업무 매뉴얼, 챗봇을 발주처 입장에서 검토하고 승인할 때 쓸 기준을 만듭니다.
+### 금융권 차세대 사업 PMO, AI 부문 <sub>2026.10 ~ · 18개월</sub>
 
-승인 기준이 없으면 인수할 때 판단할 근거도 없습니다. 착수 단계에 AI 검토 양식 11종과 운영 승인 점검표 24항목(필수 20 · 권장 4, 초안)부터 만들었습니다. 코드 리뷰는 구현 단계에 할 예정이고, 챗봇 평가 기록표는 지금 사용 중입니다.
+수행사가 AI로 만드는 코드와 업무 매뉴얼, 챗봇을 발주처 입장에서 검토하고 승인할 기준을 만듭니다.
 
-투입한 뒤에는 폐쇄망이라 AI를 쓸 수 없습니다. 쓸 수 있는 동안 PMO 양식 47종을 고객사 양식에 맞춰 만들고 반입 목록까지 정리했습니다. 수행사의 산출물 내역서 98행은 발주 문서와 수행계획서에 대조해 검토의견 21건을 냈습니다.
+- **승인 기준부터 마련했습니다.** 착수 단계에 AI 검토 양식 11종과 운영 승인 점검표 24항목(필수 20 · 권장 4, 초안)을 만들었습니다. 챗봇 평가 기록표는 지금 쓰고 있고, 코드 리뷰는 구현 단계에 할 예정입니다.
+- **산출물을 문서와 대조했습니다.** 수행사의 산출물 내역서 98행을 발주 문서와 수행계획서에 맞춰 보고 검토의견 21건을 냈습니다.
+- **폐쇄망에 들어가기 전에 준비했습니다.** 투입한 뒤에는 AI를 쓸 수 없어, 그 전에 PMO 양식 47종을 고객사 양식에 맞추고 반입 목록까지 정리했습니다.
 
-그 전에는 사내 프로젝트 관리 시스템(PMS)을 고쳤습니다(2026.09 – 11). 이 정도면 됐다는 의견이 있었지만, AI 에이전트 여섯에게 역할별로 써 보게 하니 문제 74건이 나왔습니다. 같은 프로젝트의 진척률이 대시보드에는 66%, 공정 화면에는 55%로 나오고 있었습니다. 새 기능보다 이 숫자부터 맞췄고, 엑셀로 올린 실적이 안내 없이 누락되는 결함도 고쳤습니다. 지금은 프로젝트 3개에서 40명 정도가 쓰고 있으며 회사 동료가 이어서 발전시키고 있습니다.
+### 사내 프로젝트 관리 시스템(PMS) 고도화 <sub>2026.09 – 11</sub>
+
+- **문제 74건을 찾았습니다.** AI 에이전트 여섯에게 역할별로 써 보게 했습니다.
+- **새 기능보다 숫자부터 맞췄습니다.** 같은 프로젝트의 진척률이 대시보드에는 66%, 공정 화면에는 55%로 나오고 있었습니다. 엑셀로 올린 실적이 안내 없이 누락되는 결함도 고쳤습니다.
+- **지금도 쓰이고 있습니다.** 프로젝트 3개에서 40명 정도가 쓰고, 회사 동료가 이어서 발전시키고 있습니다.
 
 <sub>사업과 발주처, 회사 이름은 밝히지 않습니다. 포트폴리오의 [AI Review](https://serenwoon.github.io/portfolio/#h-review) 장과 [PMS](https://serenwoon.github.io/portfolio/#h-pms) 장에 그림과 함께 실었습니다.</sub>
 
@@ -68,9 +73,8 @@ AI 소식을 골라 하루 한 통 메일로 저에게 보내는 GitHub Actions 
 
 인터넷이 끊긴 곳에서도 Node.js만으로 실행되는 프로젝트 관리 웹 시스템입니다. 위의 사내 PMS와는 다른 시스템입니다. 일정(WBS와 간트)과 진척, 요구사항, 산출물, 이슈와 위험, 테스트와 결함을 한 곳에서 다룹니다. 아키텍처는 제가 설계했고 개발은 Codex와 Claude Code가 했습니다.
 
-200명이 함께 쓰는 상황을 시험하자 화면이 느려 쓰기 어려웠습니다. 화면을 옮길 때마다 오가던 요청 24건을 2건으로 줄여 응답(p95)을 6.9초에서 0.13초로 낮췄습니다. 서버와 부하 발생기가 같은 노트북에 있던 값이라 실제 서버에서는 다시 측정해야 합니다.
-
-자동 검사는 v0.7의 57건에서 v0.47의 1,919건으로 늘었습니다.
+- **속도:** 200명이 함께 쓰는 시험에서 요청 24건을 2건으로 줄여 응답(p95)을 6.9초에서 0.13초로 낮췄습니다. 노트북에서 측정한 값이라 실제 서버에서는 다시 재야 합니다.
+- **자동 검사:** v0.7의 57건에서 v0.47의 1,919건으로 늘었습니다.
 
 <sub>그림은 v0.40의 대시보드이고 가상 예시 프로젝트의 자료입니다. 2026.10.13에 캡처해 흑백으로 바꿔 실었습니다. 저장소는 비공개이고, 부하 시험과 검사 기록은 포트폴리오의 [Build](https://serenwoon.github.io/portfolio/#h-pms-build) 장에 있습니다.</sub>
 
@@ -81,9 +85,7 @@ AI 소식을 골라 하루 한 통 메일로 저에게 보내는 GitHub Actions 
 [게임 열기](https://baseball-career-sim.vercel.app)<br>
 고3부터 은퇴까지 야구 선수 한 명의 삶을 한 달씩 이어 가는 브라우저 게임입니다. 훈련과 경기뿐 아니라 계약, 부상, 인간관계, 생활 속 선택이 커리어를 만듭니다.
 
-사건 1,500개, 공개 특성 300개, 칭호 41개가 들어 있습니다. 국내 리그는 가상의 10개 구단이 팀당 144경기와 포스트시즌을 치르고, 드래프트에서는 후보 176명 가운데 110명을 11라운드에 걸쳐 지명합니다.
-
-리그 숫자는 시뮬레이션으로 검사합니다. 10개 세계를 5년씩 돌려 타율·출루율·장타율·경기당 득점·평균자책점이 정해 둔 범위를 벗어나면 실패로 잡고, 한 세계를 30년 돌려 세대교체 뒤에도 리그가 안정적인지 봅니다.
+사건 1,500개, 공개 특성 300개, 칭호 41개가 들어 있습니다. 리그 기록이 현실적인 범위를 벗어나지 않는지는 시뮬레이션으로 검사합니다.
 
 게임 기획은 제가 했고 개발은 Claude Code와 Codex가 했습니다. 이름은 아직 정하지 않아 작업명으로 부릅니다.
 
@@ -117,6 +119,10 @@ AI 소식을 골라 하루 한 통 메일로 저에게 보내는 GitHub Actions 
 | MABC 2026 <sub>2026.09</sub> | [다시, 한 걸음](https://one-step-beta.vercel.app) | 개인 |
 | JunctionX Korea 2026 · Upstage 트랙 <sub>2026.08</sub> | [Solar for Bid](https://serenwoon.github.io/portfolio/#h-contests) | 4인 팀 · 기획·AI 파이프라인 |
 
+<details>
+<summary><b>출품작 설명 펼쳐 보기</b></summary>
+<br>
+
 [Drive Well](https://serenwoon.github.io/portfolio/#h-drivewell) · [팀 저장소](https://github.com/Drive-well-hyundai/drive-well)<br>
 회전하기 전에 방향지시등을 미리 켰는지, 속도를 미리 줄였는지를 내비의 다음 회전과 맞춰 평가하는 Pleos Connect 차량용 앱입니다. 저는 판정 엔진을 맡아 팀의 기준 구현과 시나리오 11개의 결과가 글자까지 같은지 골든 테스트로 맞췄습니다. 엔진만 따로 측정한 부하는 신호 한 건당 136ns였습니다. 맥에서 측정한 값이라 차량 기기의 부하는 아닙니다.
 
@@ -132,7 +138,13 @@ AI 소식을 골라 하루 한 통 메일로 저에게 보내는 GitHub Actions 
 [Solar for Bid](https://serenwoon.github.io/portfolio/#h-contests)<br>
 회사 서류를 올리면 응찰할 수 있는 입찰 공고를 골라 주는 문서 에이전트입니다. 저는 기획과 판정 규칙을 맡았습니다. AI가 근거 쪽수 없이 제외한 공고는 다시 추천 목록으로 돌립니다.
 
+</details>
+
 ## Earlier <sub>앞서 만든 공개 저장소</sub>
+
+<details>
+<summary><b>저장소 17개 펼쳐 보기</b></summary>
+<br>
 
 | 저장소 | 시기 | 내용 |
 | :-- | :-- | :-- |
@@ -154,7 +166,9 @@ AI 소식을 골라 하루 한 통 메일로 저에게 보내는 GitHub Actions 
 | [spaced-quiz](https://github.com/serenwoon/spaced-quiz) | 2026.08 | 마크다운 노트의 문항을 터미널에서 간격 반복으로 푸는 도구 |
 | [agent-workflow](https://github.com/serenwoon/agent-workflow) | 2026.08 | 긴 문서를 에이전트에 맡길 때 쓰는 검사 절차 |
 
-<sub>틀린 측정과 정정한 숫자는 각 저장소의 README에 지우지 않고 남겼습니다.</sub>
+</details>
+
+<sub>틀린 측정과 정정한 숫자는 각 저장소의 README와 DETAILS.md에 지우지 않고 남겼습니다.</sub>
 
 ## Education <sub>학력</sub>
 

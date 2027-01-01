@@ -1,3 +1,8 @@
+**마침표를 찍은 뒤에야 보이는 문장이 있다.**<br>
+**그 문장을 찾아 한 번 더 읽는 기획자입니다.**
+
+정운 | AX · AI 기획
+
 [![Portfolio — serenwoon.github.io/portfolio](https://img.shields.io/badge/Portfolio-serenwoon.github.io%2Fportfolio-2E2E2E?style=for-the-badge&labelColor=161616)](https://serenwoon.github.io/portfolio/)
 [![PDF — 14쪽](https://img.shields.io/badge/PDF-14%EC%AA%BD-2E2E2E?style=for-the-badge&labelColor=161616)](https://serenwoon.github.io/portfolio/portfolio.pdf)
 
@@ -9,13 +14,13 @@
 | [**한 페이지로 보기**](https://serenwoon.github.io/portfolio/) · [**창으로 보기**](https://serenwoon.github.io/portfolio/windows/) | [**portfolio.pdf**](https://serenwoon.github.io/portfolio/portfolio.pdf) <sub>14쪽 · 4.0MB</sub> |
 | 화면 폭에 따라 12칸·8칸·4칸으로 바뀝니다. 창 판은 같은 장을 바탕화면의 창으로 엽니다. | 한 장에 한 쪽씩 담았습니다. 골라 묶은 요약판도 있습니다. [금융 IT기획](https://serenwoon.github.io/portfolio/portfolio-finance.pdf) <sub>9쪽</sub> · [AI 서비스 기획](https://serenwoon.github.io/portfolio/portfolio-ai.pdf) <sub>9쪽</sub> |
 
-설치 없이 바로 열어 볼 수 있는 것은 열 가지입니다. 최근에 만든 순서입니다.
+설치 없이 바로 열어 볼 수 있는 것은 열한 가지입니다. 최근에 만든 순서입니다.
 
-[영수증의 둘째 칸](https://serenwoon.github.io/receipt-second-column/) · [붐비는 날 달력](https://serenwoon.github.io/olpark-calendar/) · [AI 조간](https://serenwoon.github.io/ai-jogan/) · [야구 커리어 게임](https://baseball-career-sim.vercel.app) · [star-cards](https://star-cards-tau.vercel.app) · [star-voyage](https://star-voyage-sooty.vercel.app) · [믿어도 돼?](https://public-ai-audit.vercel.app) · [다시, 한 걸음](https://one-step-beta.vercel.app) · [quote-review](https://serenwoon.github.io/quote-review/) · [g2b-daily](https://serenwoon.github.io/g2b-daily/)
+[출근 게임](https://serenwoon.github.io/commute-train/) · [영수증의 둘째 칸](https://serenwoon.github.io/receipt-second-column/) · [붐비는 날 달력](https://serenwoon.github.io/olpark-calendar/) · [AI 조간](https://serenwoon.github.io/ai-jogan/) · [야구 커리어 게임](https://baseball-career-sim.vercel.app) · [star-cards](https://star-cards-tau.vercel.app) · [star-voyage](https://star-voyage-sooty.vercel.app) · [믿어도 돼?](https://public-ai-audit.vercel.app) · [다시, 한 걸음](https://one-step-beta.vercel.app) · [quote-review](https://serenwoon.github.io/quote-review/) · [g2b-daily](https://serenwoon.github.io/g2b-daily/)
 
 ## Work <sub>회사 일</sub>
 
-금융권 차세대 사업의 PMO에서 AI 부문을 맡고 있습니다(2026.11 ~, 18개월). 수행사가 AI로 만드는 코드와 업무 매뉴얼, 챗봇을 발주처 입장에서 검토하고 승인할 때 쓸 기준을 만듭니다.
+금융권 차세대 사업의 PMO에서 AI 부문을 맡고 있습니다(2026.10 ~, 18개월). 수행사가 AI로 만드는 코드와 업무 매뉴얼, 챗봇을 발주처 입장에서 검토하고 승인할 때 쓸 기준을 만듭니다.
 
 승인 기준이 없으면 인수할 때 판단할 근거도 없습니다. 착수 단계에 AI 검토 양식 11종과 운영 승인 점검표 24항목(필수 20 · 권장 4, 초안)부터 만들었습니다. 코드 리뷰는 구현 단계에 할 예정이고, 챗봇 평가 기록표는 지금 사용 중입니다.
 
@@ -26,6 +31,11 @@
 <sub>사업과 발주처, 회사 이름은 밝히지 않습니다. 포트폴리오의 [AI Review](https://serenwoon.github.io/portfolio/#h-review) 장과 [PMS](https://serenwoon.github.io/portfolio/#h-pms) 장에 그림과 함께 실었습니다.</sub>
 
 ## Recent <sub>최근 작업 2026.11 – 12</sub>
+
+### 자취방 계약 전에 출근부터 <sub>2026.12</sub>
+
+[게임 열기](https://serenwoon.github.io/commute-train/) · [commute-train](https://github.com/serenwoon/commute-train)<br>
+첫 자취방을 보러 가기 전에 해 보는 게임입니다. AI가 추천한 동네의 방을 월세 예산 안에서 고르고 닷새 동안 아침 8시 지하철로 출근해 봅니다. AI의 같은 답변에 나온 봉천과 구의는 월세 중간값이 55만 원으로 같습니다. 강남까지 갈 때 정원을 넘긴 칸에 타는 시간은 봉천이 15분, 구의가 0분입니다.
 
 ### 붐비는 날 달력 <sub>2026.12</sub>
 
@@ -43,7 +53,7 @@
 ### AI 조간 <sub>2026.10부터 매일</sub>
 
 [지난 호 보기](https://serenwoon.github.io/ai-jogan/) · [ai-jogan](https://github.com/serenwoon/ai-jogan)<br>
-AI 소식을 골라 하루 한 통 메일로 저에게 보내는 GitHub Actions 파이프라인입니다. 10월 28일부터 12월 22일까지 55호를 냈습니다. 글은 Claude가 쓰지만 검사와 커밋, 발송은 파이썬 코드가 맡습니다. 말투를 다듬은 글에 초안에 없던 숫자가 생기면 그 글은 버리고 초안을 보냅니다.
+AI 소식을 골라 하루 한 통 메일로 저에게 보내는 GitHub Actions 파이프라인입니다. 10월 28일부터 12월 31일까지 64호를 냈습니다. 글은 Claude가 쓰지만 검사와 커밋, 발송은 파이썬 코드가 맡습니다. 말투를 다듬은 글에 초안에 없던 숫자가 생기면 그 글은 버리고 초안을 보냅니다.
 
 ### K-푸드 수출 유망국 <sub>2026.11</sub>
 
@@ -129,7 +139,7 @@ AI 소식을 골라 하루 한 통 메일로 저에게 보내는 GitHub Actions 
 | [star-cards](https://github.com/serenwoon/star-cards) | 2026.09 – 10 | 생년월일로 별자리 카드 일곱 장을 만들어 저장하고 공유하는 사이트 |
 | [star-voyage](https://github.com/serenwoon/star-voyage) | 2026.09 | 출생 차트를 지도처럼 둘러보는 점성술 공부 사이트. 행성 위치는 기준값과 최대 0.004° 차이 |
 | [public-ai-audit](https://github.com/serenwoon/public-ai-audit) | 2026.09 | 공공서비스를 안내하는 AI 답변에서 지난 날짜와 모호한 날짜를 찾아 되물을 질문을 만드는 도구 |
-| [g2b-daily](https://github.com/serenwoon/g2b-daily) | 2026.09부터 매일 | 나라장터 용역 공고를 매일 수집하는 공개 데이터. 12월 19일까지 111일 중 90일 저장 |
+| [g2b-daily](https://github.com/serenwoon/g2b-daily) | 2026.09부터 매일 | 나라장터 용역 공고를 매일 수집하는 공개 데이터. 12월 31일까지 123일 중 96일 저장 |
 | [quote-review](https://github.com/serenwoon/quote-review) | 2026.09 | 문서 AI가 뽑은 인용 793칸이 원본 PDF에 있는지 사람이 확인하는 화면 |
 | [pdf-read-order](https://github.com/serenwoon/pdf-read-order) | 2026.09 | 채용공고 PDF 104건 중 94건에서 글자는 같은데 읽는 순서가 달라진 기록 |
 | [pdf-space-guess](https://github.com/serenwoon/pdf-space-guess) | 2026.09 | PDF에서 띄어쓰기가 사라지는 비율을 글꼴 종류별로 측정한 기록 |
